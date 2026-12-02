@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "اغتنم وقتك.md",
+                "file": "علمًا نافعًا/مراجع برمجية/المكتبة البرمجية/SQL/SQL 101.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "اغتنم وقتك"
+              "title": "SQL 101"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 204.6999969482422
+    "width": 204.6999969482422,
+    "collapsed": true
   },
   "right": {
     "id": "0e718f17f879071c",
